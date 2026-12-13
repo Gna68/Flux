@@ -22,17 +22,17 @@
 
 ---
 
+
 ## Demo
 
-<p align="center">
-  <a href="docs/videos/demo.mp4">
-    <img src="docs/images/screenshot-main.png" width="860" alt="Flux demo: click to play the video">
-  </a>
-</p>
-<p align="center"><em>Click the screenshot to play the demo video.</em></p>
+https://github.com/user-attachments/assets/b19104d3-511c-4a28-984d-371d4825c3ad
 
 <p align="center">
-  <img src="docs/images/screenshot-image-preview.png" width="860" alt="Flux previewing an image inside the terminal">
+  <img src="docs/images/screenshot-main.png" width="860" alt="Flux main interface">
+</p>
+
+<p align="center">
+  <img src="docs/images/screenshot-image-preview.png" width="860" alt="Flux image preview">
 </p>
 
 ## Features
