@@ -1,0 +1,29 @@
+
+# Rust build artifacts
+/target/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Private keys and certificates
+*.pem
+*.key
+
+# Local configuration
+*.local
+config.local.toml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
